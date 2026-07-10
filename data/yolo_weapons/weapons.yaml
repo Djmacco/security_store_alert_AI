@@ -1,0 +1,11 @@
+path: ./data/yolo_weapons
+train: train/images
+val:   valid/images
+test:  test/images
+nc: 5
+names:
+  0: knife
+  1: gun
+  2: machete
+  3: stick
+  4: bottle

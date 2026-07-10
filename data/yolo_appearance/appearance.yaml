@@ -1,0 +1,9 @@
+path: ./data/yolo_appearance
+train: train/images
+val:   valid/images
+test:  test/images
+nc: 3
+names:
+  0: face_visible_normal
+  1: face_masked
+  2: fully_concealed
